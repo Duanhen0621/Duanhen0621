@@ -1,4 +1,4 @@
-### 👋 Hi there! Welcome to my profile!
+### 👋 Hi there!
 
 - 🎓 Software Engineering student.
 - 💪 Playing basketball & lifting weights.
